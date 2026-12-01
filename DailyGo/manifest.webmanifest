@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "DailyGo｜智慧行程管理助手",
+  "short_name": "DailyGo",
+  "description": "整理每日行程、待辦與提醒。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f5fb",
+  "theme_color": "#6554d9",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
