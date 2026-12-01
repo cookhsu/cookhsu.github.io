@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dailygo-shell-v1';
+const CACHE_NAME = 'dailygo-shell-v2';
 const APP_SHELL = [
   './',
   './index.html',
